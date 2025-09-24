@@ -1,0 +1,43 @@
+body {
+    background: #f4f4f9;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+.input {
+    margin: 20px;
+}
+
+input {
+    padding: 10px;
+    width: 200px;
+}
+
+button {
+    padding: 10px 15px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+#adicionar {
+    background-color: #28a745;
+    color: white;
+    border: none;
+}
+
+#limpar {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+}
+
+ul {
+    padding: 10px;
+    max-width: 200px;
+    margin: 0 auto;
+}
+
+.produto {
+    text-decoration: line-through;
+}
